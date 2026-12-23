@@ -1,0 +1,3613 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &-21168788834986637
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8557342289391247045}
+  - component: {fileID: 3110068989121686249}
+  - component: {fileID: -2118609289927150206}
+  - component: {fileID: 4841181669701658052}
+  - component: {fileID: 6421928029493232423}
+  - component: {fileID: -4471233686414473133}
+  - component: {fileID: 1931089952145539523}
+  - component: {fileID: -1368071008663902891}
+  - component: {fileID: 5592771388319461808}
+  - component: {fileID: -753581511557720762}
+  - component: {fileID: 670687725900746531}
+  - component: {fileID: 7807284000722124723}
+  - component: {fileID: 5386153107534121409}
+  - component: {fileID: -8284107947516073135}
+  m_Layer: 8
+  m_Name: "Habitation Module"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8557342289391247045
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_GameObject: {fileID: -21168788834986637}
+  m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 4752388336296372659}
+  - {fileID: 4323293018335643984}
+  - {fileID: 406470797126138613}
+  - {fileID: 3398196114935967422}
+  - {fileID: 1220003242400980922}
+  - {fileID: 7226011427012666246}
+  m_Father: {fileID: 0}
+--- !u!1 &5003505921385252258
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4752388336296372659}
+  - component: {fileID: 4449295320777749278}
+  - component: {fileID: 8425391916461249481}
+  - component: {fileID: -2416409692610011780}
+  - component: {fileID: -5347432013289412181}
+  - component: {fileID: 6924584406488220336}
+  - component: {fileID: 4618265004531781672}
+  - component: {fileID: -3856071118229058755}
+  - component: {fileID: 2718703412132744486}
+  - component: {fileID: 5951117155373813992}
+  - component: {fileID: 1023251301335429857}
+  - component: {fileID: -563298319436037106}
+  - component: {fileID: 3523784521330127333}
+  m_Layer: 8
+  m_Name: "Connector Piece"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4752388336296372659
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_GameObject: {fileID: 5003505921385252258}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 3.99, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8557342289391247045}
+--- !u!114 &4449295320777749278
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003505921385252258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d96e122f666f27140a430b6f43b5ac6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  orientation:
+    value:
+      x: 1
+      y: 1
+      z: 0
+--- !u!114 &8425391916461249481
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003505921385252258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c86f5a5df11278449447b85a93fd5f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  doubleVariables:
+    saves:
+    - name: "width_original"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "width_a"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c7565000600000000000000400b
+    - name: "width_b"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c756500069a9999999999f93f0b
+    - name: "height"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c756500069a9999999999d93f0b
+    - name: "mass_wet"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "fuel_percent"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "mass"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c7565000600000000000000000b
+  boolVariables:
+    saves: []
+  stringVariables:
+    saves:
+    - name: "color_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+    - name: "shape_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+--- !u!114 &-2416409692610011780
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003505921385252258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8522a1b03f1d09c4e8f4581cc99ed617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attachmentSurfaces: 1
+  dragSurfaces: 1
+  colliderArea: 1
+  attachByOverlap: 1
+  physicsCollider: 0
+  clickArea: 1
+  baseDepth: 0
+  composedBaseDepth:
+    variables: {fileID: 0}
+    input: 
+  isComposedDepth: 0
+  depthMultiplier: 1
+  advancedCut: 0
+  cut: 0
+  advancedCutData:
+    cuts: []
+  reduceResolution: 0
+  width_a:
+    variables: {fileID: 8425391916461249481}
+    input: "width_a"
+  width_b:
+    variables: {fileID: 8425391916461249481}
+    input: "width_b"
+  height_a:
+    variables: {fileID: 8425391916461249481}
+    input: "0"
+  height_b:
+    variables: {fileID: 8425391916461249481}
+    input: "height"
+--- !u!114 &-5347432013289412181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003505921385252258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7560b24127b2fe45909a6821f093671, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  renderQueueOffset: 0
+  pipeData: {fileID: -2416409692610011780}
+  textures:
+    textureMode: 0
+    texture:
+      colorTexture: {fileID: 11400000, guid: ed2b2bcfb6ddc48f56cf3ba289e203c3, type: 2}
+      shapeTexture: {fileID: 11400000, guid: b59ace3af141e6784e6586060d7e8ab0, type: 2}
+    textures: []
+    widthMode: 0
+    width:
+      variables: {fileID: 0}
+      input: 
+  colors:
+    mode: 0
+    color:
+      type: 0
+      colorBasic: {r: 1, g: 1, b: 1, a: 1}
+      colorModule: {fileID: 0}
+    colors: []
+  leftCover: 0
+  centerCover: 0
+  rightCover: 0
+  separatorRing: 0
+  smoothShading: 0
+  onSetColorTexture: {}
+--- !u!114 &6924584406488220336
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003505921385252258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a992037912a16d46a9e6c80c7e82ee8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  skinTag: "tank"
+  meshModules:
+  - {fileID: -5347432013289412181}
+  colorTextureName:
+    variableName: "color_tex"
+    referenceToVariables: {fileID: 8425391916461249481}
+    localValue: 
+  shapeTextureName:
+    variableName: "shape_tex"
+    referenceToVariables: {fileID: 8425391916461249481}
+    localValue: 
+  disableColorSelect: 0
+  disableShapeSelect: 0
+--- !u!114 &4618265004531781672
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003505921385252258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ec10b9375b46f049ae5f1dea9294f6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - position:
+      variables: {fileID: 8425391916461249481}
+      x:
+        variables: {fileID: 8425391916461249481}
+        input: "0"
+      y:
+        variables: {fileID: 8425391916461249481}
+        input: "0"
+  - position:
+      variables: {fileID: 8425391916461249481}
+      x:
+        variables: {fileID: 8425391916461249481}
+        input: "0"
+      y:
+        variables: {fileID: 8425391916461249481}
+        input: "height"
+--- !u!114 &-3856071118229058755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003505921385252258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e6816d1b05c0ac48bfc5b847420486e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  adaptPoints:
+  - reciverType: 0
+    position:
+      variables: {fileID: 8425391916461249481}
+      x:
+        variables: {fileID: 8425391916461249481}
+        input: "0"
+      y:
+        variables: {fileID: 8425391916461249481}
+        input: "0"
+    normal: {x: 0, y: -1}
+    adaptRange:
+      min:
+        variables: {fileID: 8425391916461249481}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: 8425391916461249481}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: 8425391916461249481}
+      position:
+        variables: {fileID: 8425391916461249481}
+        x:
+          variables: {fileID: 8425391916461249481}
+          input: 
+        y:
+          variables: {fileID: 8425391916461249481}
+          input: 
+      size:
+        variables: {fileID: 8425391916461249481}
+        x:
+          variables: {fileID: 8425391916461249481}
+          input: 
+        y:
+          variables: {fileID: 8425391916461249481}
+          input: 
+    defaultOutput:
+      variables: {fileID: 8425391916461249481}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_a"
+      referenceToVariables: {fileID: 8425391916461249481}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: 8425391916461249481}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: 8425391916461249481}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: 8425391916461249481}
+      localValue: 0
+  - reciverType: 0
+    position:
+      variables: {fileID: 8425391916461249481}
+      x:
+        variables: {fileID: 8425391916461249481}
+        input: "0"
+      y:
+        variables: {fileID: 8425391916461249481}
+        input: "height"
+    normal: {x: 0, y: 1}
+    adaptRange:
+      min:
+        variables: {fileID: 8425391916461249481}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: 8425391916461249481}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: 8425391916461249481}
+      position:
+        variables: {fileID: 8425391916461249481}
+        x:
+          variables: {fileID: 8425391916461249481}
+          input: 
+        y:
+          variables: {fileID: 8425391916461249481}
+          input: 
+      size:
+        variables: {fileID: 8425391916461249481}
+        x:
+          variables: {fileID: 8425391916461249481}
+          input: 
+        y:
+          variables: {fileID: 8425391916461249481}
+          input: 
+    defaultOutput:
+      variables: {fileID: 8425391916461249481}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_b"
+      referenceToVariables: {fileID: 8425391916461249481}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: 8425391916461249481}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: 8425391916461249481}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: 8425391916461249481}
+      localValue: 0
+  ignoreOccupied: 0
+  applySeparatorFix: 0
+  applyFairingConeFix: 0
+  original:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+  width:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+--- !u!114 &2718703412132744486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003505921385252258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 641659d31fdc50c4aa71e2efbc218dd3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: 8425391916461249481}
+      x:
+        variables: {fileID: 8425391916461249481}
+        input: "0"
+      y:
+        variables: {fileID: 8425391916461249481}
+        input: "0"
+    normal: {x: 0, y: -1}
+    type: 0
+    output:
+      variables: {fileID: 8425391916461249481}
+      input: "width_a"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: 8425391916461249481}
+      x:
+        variables: {fileID: 8425391916461249481}
+        input: "0"
+      y:
+        variables: {fileID: 8425391916461249481}
+        input: "height"
+    normal: {x: 0, y: 1}
+    type: 0
+    output:
+      variables: {fileID: 8425391916461249481}
+      input: "width_b"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+--- !u!114 &5951117155373813992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003505921385252258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e286d6d53d7956c42a93c464053e29e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  impactTolerance: 1
+  ownEngineNozzle: {fileID: 0}
+  polygon: {fileID: -2416409692610011780}
+--- !u!114 &1023251301335429857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003505921385252258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30c5c5e3479f6f246b7ca416398a7a6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!23 &-563298319436037106
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003505921385252258}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_LightmapIndex: 65535
+  m_LightmapIndexDynamic: 65535
+  m_LightmapTilingOffset: {x: 1, y: 1, z: 0, w: 0}
+  m_LightmapTilingOffsetDynamic: {x: 1, y: 1, z: 0, w: 0}
+  m_Materials:
+  - {fileID: 2100000, guid: e52d76acc88b7f1488d5339895c05236, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+  m_EnlightenVertexStream: {fileID: 0}
+--- !u!33 &3523784521330127333
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5003505921385252258}
+  m_Mesh: {fileID: 0}
+--- !u!1 &-6813261702907570170
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4323293018335643984}
+  - component: {fileID: 8700848265547268678}
+  - component: {fileID: 9098996250871311928}
+  - component: {fileID: 6864670347756105242}
+  - component: {fileID: -6188993503818697007}
+  - component: {fileID: 1224980862986252125}
+  - component: {fileID: -2073337104661613031}
+  - component: {fileID: -3272340620467278892}
+  - component: {fileID: 472491047618065308}
+  - component: {fileID: -8765763467062618199}
+  - component: {fileID: 2466801278176897670}
+  - component: {fileID: -8545014115187039705}
+  - component: {fileID: -9194742311755196096}
+  m_Layer: 8
+  m_Name: "Connector Piece"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4323293018335643984
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_GameObject: {fileID: -6813261702907570170}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.01, z: 0}
+  m_LocalScale: {x: 1, y: -1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8557342289391247045}
+--- !u!114 &8700848265547268678
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -6813261702907570170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d96e122f666f27140a430b6f43b5ac6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  orientation:
+    value:
+      x: 1
+      y: 1
+      z: 0
+--- !u!114 &9098996250871311928
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -6813261702907570170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c86f5a5df11278449447b85a93fd5f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  doubleVariables:
+    saves:
+    - name: "width_original"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "width_a"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c7565000600000000000000400b
+    - name: "width_b"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f83f0b
+    - name: "height"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c756500069a9999999999d93f0b
+    - name: "mass_wet"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "fuel_percent"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "mass"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c7565000600000000000000000b
+  boolVariables:
+    saves: []
+  stringVariables:
+    saves:
+    - name: "color_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+    - name: "shape_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+--- !u!114 &6864670347756105242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -6813261702907570170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8522a1b03f1d09c4e8f4581cc99ed617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attachmentSurfaces: 1
+  dragSurfaces: 1
+  colliderArea: 1
+  attachByOverlap: 1
+  physicsCollider: 0
+  clickArea: 1
+  baseDepth: 0
+  composedBaseDepth:
+    variables: {fileID: 0}
+    input: 
+  isComposedDepth: 0
+  depthMultiplier: 1
+  advancedCut: 0
+  cut: 0
+  advancedCutData:
+    cuts: []
+  reduceResolution: 0
+  width_a:
+    variables: {fileID: 9098996250871311928}
+    input: "width_a"
+  width_b:
+    variables: {fileID: 9098996250871311928}
+    input: "width_b"
+  height_a:
+    variables: {fileID: 9098996250871311928}
+    input: "0"
+  height_b:
+    variables: {fileID: 9098996250871311928}
+    input: "height"
+--- !u!114 &-6188993503818697007
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -6813261702907570170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7560b24127b2fe45909a6821f093671, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  renderQueueOffset: 0
+  pipeData: {fileID: 6864670347756105242}
+  textures:
+    textureMode: 0
+    texture:
+      colorTexture: {fileID: 11400000, guid: ed2b2bcfb6ddc48f56cf3ba289e203c3, type: 2}
+      shapeTexture: {fileID: 11400000, guid: b59ace3af141e6784e6586060d7e8ab0, type: 2}
+    textures: []
+    widthMode: 0
+    width:
+      variables: {fileID: 0}
+      input: 
+  colors:
+    mode: 0
+    color:
+      type: 0
+      colorBasic: {r: 1, g: 1, b: 1, a: 1}
+      colorModule: {fileID: 0}
+    colors: []
+  leftCover: 0
+  centerCover: 0
+  rightCover: 0
+  separatorRing: 0
+  smoothShading: 0
+  onSetColorTexture: {}
+--- !u!114 &1224980862986252125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -6813261702907570170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a992037912a16d46a9e6c80c7e82ee8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  skinTag: "tank"
+  meshModules:
+  - {fileID: -6188993503818697007}
+  colorTextureName:
+    variableName: "color_tex"
+    referenceToVariables: {fileID: 9098996250871311928}
+    localValue: 
+  shapeTextureName:
+    variableName: "shape_tex"
+    referenceToVariables: {fileID: 9098996250871311928}
+    localValue: 
+  disableColorSelect: 0
+  disableShapeSelect: 0
+--- !u!114 &-2073337104661613031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -6813261702907570170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ec10b9375b46f049ae5f1dea9294f6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - position:
+      variables: {fileID: 9098996250871311928}
+      x:
+        variables: {fileID: 9098996250871311928}
+        input: "0"
+      y:
+        variables: {fileID: 9098996250871311928}
+        input: "0"
+  - position:
+      variables: {fileID: 9098996250871311928}
+      x:
+        variables: {fileID: 9098996250871311928}
+        input: "0"
+      y:
+        variables: {fileID: 9098996250871311928}
+        input: "height"
+--- !u!114 &-3272340620467278892
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -6813261702907570170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e6816d1b05c0ac48bfc5b847420486e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  adaptPoints:
+  - reciverType: 0
+    position:
+      variables: {fileID: 9098996250871311928}
+      x:
+        variables: {fileID: 9098996250871311928}
+        input: "0"
+      y:
+        variables: {fileID: 9098996250871311928}
+        input: "0"
+    normal: {x: 0, y: -1}
+    adaptRange:
+      min:
+        variables: {fileID: 9098996250871311928}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: 9098996250871311928}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: 9098996250871311928}
+      position:
+        variables: {fileID: 9098996250871311928}
+        x:
+          variables: {fileID: 9098996250871311928}
+          input: 
+        y:
+          variables: {fileID: 9098996250871311928}
+          input: 
+      size:
+        variables: {fileID: 9098996250871311928}
+        x:
+          variables: {fileID: 9098996250871311928}
+          input: 
+        y:
+          variables: {fileID: 9098996250871311928}
+          input: 
+    defaultOutput:
+      variables: {fileID: 9098996250871311928}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_a"
+      referenceToVariables: {fileID: 9098996250871311928}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: 9098996250871311928}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: 9098996250871311928}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: 9098996250871311928}
+      localValue: 0
+  - reciverType: 0
+    position:
+      variables: {fileID: 9098996250871311928}
+      x:
+        variables: {fileID: 9098996250871311928}
+        input: "0"
+      y:
+        variables: {fileID: 9098996250871311928}
+        input: "height"
+    normal: {x: 0, y: 1}
+    adaptRange:
+      min:
+        variables: {fileID: 9098996250871311928}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: 9098996250871311928}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: 9098996250871311928}
+      position:
+        variables: {fileID: 9098996250871311928}
+        x:
+          variables: {fileID: 9098996250871311928}
+          input: 
+        y:
+          variables: {fileID: 9098996250871311928}
+          input: 
+      size:
+        variables: {fileID: 9098996250871311928}
+        x:
+          variables: {fileID: 9098996250871311928}
+          input: 
+        y:
+          variables: {fileID: 9098996250871311928}
+          input: 
+    defaultOutput:
+      variables: {fileID: 9098996250871311928}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_b"
+      referenceToVariables: {fileID: 9098996250871311928}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: 9098996250871311928}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: 9098996250871311928}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: 9098996250871311928}
+      localValue: 0
+  ignoreOccupied: 0
+  applySeparatorFix: 0
+  applyFairingConeFix: 0
+  original:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+  width:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+--- !u!114 &472491047618065308
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -6813261702907570170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 641659d31fdc50c4aa71e2efbc218dd3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: 9098996250871311928}
+      x:
+        variables: {fileID: 9098996250871311928}
+        input: "0"
+      y:
+        variables: {fileID: 9098996250871311928}
+        input: "0"
+    normal: {x: 0, y: -1}
+    type: 0
+    output:
+      variables: {fileID: 9098996250871311928}
+      input: "width_a"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: 9098996250871311928}
+      x:
+        variables: {fileID: 9098996250871311928}
+        input: "0"
+      y:
+        variables: {fileID: 9098996250871311928}
+        input: "height"
+    normal: {x: 0, y: 1}
+    type: 0
+    output:
+      variables: {fileID: 9098996250871311928}
+      input: "width_b"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+--- !u!114 &-8765763467062618199
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -6813261702907570170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e286d6d53d7956c42a93c464053e29e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  impactTolerance: 1
+  ownEngineNozzle: {fileID: 0}
+  polygon: {fileID: 6864670347756105242}
+--- !u!114 &2466801278176897670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -6813261702907570170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30c5c5e3479f6f246b7ca416398a7a6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!23 &-8545014115187039705
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -6813261702907570170}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_LightmapIndex: 65535
+  m_LightmapIndexDynamic: 65535
+  m_LightmapTilingOffset: {x: 1, y: 1, z: 0, w: 0}
+  m_LightmapTilingOffsetDynamic: {x: 1, y: 1, z: 0, w: 0}
+  m_Materials:
+  - {fileID: 2100000, guid: e52d76acc88b7f1488d5339895c05236, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+  m_EnlightenVertexStream: {fileID: 0}
+--- !u!33 &-9194742311755196096
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -6813261702907570170}
+  m_Mesh: {fileID: 0}
+--- !u!1 &7355527743413024601
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 406470797126138613}
+  - component: {fileID: -6367251585914450000}
+  - component: {fileID: 3261269428283394298}
+  - component: {fileID: -4991955275487525991}
+  - component: {fileID: -5473854882196032538}
+  - component: {fileID: 5940230748399908830}
+  - component: {fileID: -259021909722541602}
+  - component: {fileID: 1693494049035734288}
+  - component: {fileID: -4417832649397967012}
+  - component: {fileID: 3680030695181899061}
+  - component: {fileID: 8916306146427946471}
+  - component: {fileID: 6927059143775470431}
+  - component: {fileID: 7157199863502952349}
+  m_Layer: 8
+  m_Name: "Window"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &406470797126138613
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_GameObject: {fileID: 7355527743413024601}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.15, z: 0}
+  m_LocalScale: {x: 0.075, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8557342289391247045}
+--- !u!114 &-6367251585914450000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7355527743413024601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d96e122f666f27140a430b6f43b5ac6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  orientation:
+    value:
+      x: 1
+      y: 1
+      z: 0
+--- !u!114 &3261269428283394298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7355527743413024601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c86f5a5df11278449447b85a93fd5f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  doubleVariables:
+    saves:
+    - name: "width_original"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "width_a"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c756500060000000000002e400b
+    - name: "width_b"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c756500060000000000002e400b
+    - name: "height"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "mass_wet"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "fuel_percent"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "mass"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c7565000600000000000000000b
+  boolVariables:
+    saves: []
+  stringVariables:
+    saves:
+    - name: "color_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+    - name: "shape_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+--- !u!114 &-4991955275487525991
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7355527743413024601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8522a1b03f1d09c4e8f4581cc99ed617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attachmentSurfaces: 1
+  dragSurfaces: 1
+  colliderArea: 1
+  attachByOverlap: 1
+  physicsCollider: 0
+  clickArea: 1
+  baseDepth: 0
+  composedBaseDepth:
+    variables: {fileID: 0}
+    input: 
+  isComposedDepth: 0
+  depthMultiplier: 1
+  advancedCut: 0
+  cut: 0
+  advancedCutData:
+    cuts: []
+  reduceResolution: 0
+  width_a:
+    variables: {fileID: 3261269428283394298}
+    input: "width_a"
+  width_b:
+    variables: {fileID: 3261269428283394298}
+    input: "width_b"
+  height_a:
+    variables: {fileID: 3261269428283394298}
+    input: "0"
+  height_b:
+    variables: {fileID: 3261269428283394298}
+    input: "height"
+--- !u!114 &-5473854882196032538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7355527743413024601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7560b24127b2fe45909a6821f093671, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  renderQueueOffset: 0
+  pipeData: {fileID: -4991955275487525991}
+  textures:
+    textureMode: 0
+    texture:
+      colorTexture: {fileID: 11400000, guid: 6fdc55a8a470b4aac9e6dc3e150036a5, type: 2}
+      shapeTexture: {fileID: 11400000, guid: 89d656413a0a11cfeb58f642d2a6b94b, type: 2}
+    textures: []
+    widthMode: 0
+    width:
+      variables: {fileID: 3261269428283394298}
+      input: "67"
+  colors:
+    mode: 0
+    color:
+      type: 0
+      colorBasic: {r: 0.39417946, g: 0.5360935, b: 0.8113208, a: 1}
+      colorModule: {fileID: 0}
+    colors: []
+  leftCover: 0
+  centerCover: 0
+  rightCover: 0
+  separatorRing: 0
+  smoothShading: 0
+  onSetColorTexture: {}
+--- !u!114 &5940230748399908830
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7355527743413024601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a992037912a16d46a9e6c80c7e82ee8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  skinTag: "tank"
+  meshModules:
+  - {fileID: -5473854882196032538}
+  colorTextureName:
+    variableName: "color_tex"
+    referenceToVariables: {fileID: 3261269428283394298}
+    localValue: 
+  shapeTextureName:
+    variableName: "shape_tex"
+    referenceToVariables: {fileID: 3261269428283394298}
+    localValue: 
+  disableColorSelect: 0
+  disableShapeSelect: 0
+--- !u!114 &-259021909722541602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7355527743413024601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ec10b9375b46f049ae5f1dea9294f6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - position:
+      variables: {fileID: 3261269428283394298}
+      x:
+        variables: {fileID: 3261269428283394298}
+        input: "0"
+      y:
+        variables: {fileID: 3261269428283394298}
+        input: "0"
+  - position:
+      variables: {fileID: 3261269428283394298}
+      x:
+        variables: {fileID: 3261269428283394298}
+        input: "0"
+      y:
+        variables: {fileID: 3261269428283394298}
+        input: "height"
+--- !u!114 &1693494049035734288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7355527743413024601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e6816d1b05c0ac48bfc5b847420486e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  adaptPoints:
+  - reciverType: 0
+    position:
+      variables: {fileID: 3261269428283394298}
+      x:
+        variables: {fileID: 3261269428283394298}
+        input: "0"
+      y:
+        variables: {fileID: 3261269428283394298}
+        input: "0"
+    normal: {x: 0, y: -1}
+    adaptRange:
+      min:
+        variables: {fileID: 3261269428283394298}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: 3261269428283394298}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: 3261269428283394298}
+      position:
+        variables: {fileID: 3261269428283394298}
+        x:
+          variables: {fileID: 3261269428283394298}
+          input: 
+        y:
+          variables: {fileID: 3261269428283394298}
+          input: 
+      size:
+        variables: {fileID: 3261269428283394298}
+        x:
+          variables: {fileID: 3261269428283394298}
+          input: 
+        y:
+          variables: {fileID: 3261269428283394298}
+          input: 
+    defaultOutput:
+      variables: {fileID: 3261269428283394298}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_a"
+      referenceToVariables: {fileID: 3261269428283394298}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: 3261269428283394298}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: 3261269428283394298}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: 3261269428283394298}
+      localValue: 0
+  - reciverType: 0
+    position:
+      variables: {fileID: 3261269428283394298}
+      x:
+        variables: {fileID: 3261269428283394298}
+        input: "0"
+      y:
+        variables: {fileID: 3261269428283394298}
+        input: "height"
+    normal: {x: 0, y: 1}
+    adaptRange:
+      min:
+        variables: {fileID: 3261269428283394298}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: 3261269428283394298}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: 3261269428283394298}
+      position:
+        variables: {fileID: 3261269428283394298}
+        x:
+          variables: {fileID: 3261269428283394298}
+          input: 
+        y:
+          variables: {fileID: 3261269428283394298}
+          input: 
+      size:
+        variables: {fileID: 3261269428283394298}
+        x:
+          variables: {fileID: 3261269428283394298}
+          input: 
+        y:
+          variables: {fileID: 3261269428283394298}
+          input: 
+    defaultOutput:
+      variables: {fileID: 3261269428283394298}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_b"
+      referenceToVariables: {fileID: 3261269428283394298}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: 3261269428283394298}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: 3261269428283394298}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: 3261269428283394298}
+      localValue: 0
+  ignoreOccupied: 0
+  applySeparatorFix: 0
+  applyFairingConeFix: 0
+  original:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+  width:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+--- !u!114 &-4417832649397967012
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7355527743413024601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 641659d31fdc50c4aa71e2efbc218dd3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: 3261269428283394298}
+      x:
+        variables: {fileID: 3261269428283394298}
+        input: "0"
+      y:
+        variables: {fileID: 3261269428283394298}
+        input: "0"
+    normal: {x: 0, y: -1}
+    type: 0
+    output:
+      variables: {fileID: 3261269428283394298}
+      input: "width_a"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: 3261269428283394298}
+      x:
+        variables: {fileID: 3261269428283394298}
+        input: "0"
+      y:
+        variables: {fileID: 3261269428283394298}
+        input: "height"
+    normal: {x: 0, y: 1}
+    type: 0
+    output:
+      variables: {fileID: 3261269428283394298}
+      input: "width_b"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+--- !u!114 &3680030695181899061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7355527743413024601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e286d6d53d7956c42a93c464053e29e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  impactTolerance: 1
+  ownEngineNozzle: {fileID: 0}
+  polygon: {fileID: -4991955275487525991}
+--- !u!114 &8916306146427946471
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7355527743413024601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30c5c5e3479f6f246b7ca416398a7a6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!33 &6927059143775470431
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7355527743413024601}
+  m_Mesh: {fileID: 0}
+--- !u!23 &7157199863502952349
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7355527743413024601}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_LightmapIndex: 65535
+  m_LightmapIndexDynamic: 65535
+  m_LightmapTilingOffset: {x: 1, y: 1, z: 0, w: 0}
+  m_LightmapTilingOffsetDynamic: {x: 1, y: 1, z: 0, w: 0}
+  m_Materials:
+  - {fileID: 2100000, guid: e52d76acc88b7f1488d5339895c05236, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+  m_EnlightenVertexStream: {fileID: 0}
+--- !u!1 &4019144104071574223
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3398196114935967422}
+  - component: {fileID: -238315424817927203}
+  - component: {fileID: -5626423761276219043}
+  - component: {fileID: -584123598876520394}
+  - component: {fileID: -4006463304516982089}
+  - component: {fileID: -776847215304740162}
+  - component: {fileID: -2595961554679151476}
+  - component: {fileID: -2628141400040287242}
+  - component: {fileID: 597344898177430039}
+  - component: {fileID: -2382306301405461791}
+  - component: {fileID: -5936083900169972032}
+  - component: {fileID: 7465363659929487889}
+  - component: {fileID: 9085762795811721822}
+  m_Layer: 8
+  m_Name: "Window (3)"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3398196114935967422
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_GameObject: {fileID: 4019144104071574223}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 2.78, z: 0}
+  m_LocalScale: {x: 0.075, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8557342289391247045}
+--- !u!114 &-238315424817927203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019144104071574223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d96e122f666f27140a430b6f43b5ac6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  orientation:
+    value:
+      x: 1
+      y: 1
+      z: 0
+--- !u!114 &-5626423761276219043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019144104071574223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c86f5a5df11278449447b85a93fd5f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  doubleVariables:
+    saves:
+    - name: "width_original"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "width_a"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c756500060000000000002e400b
+    - name: "width_b"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c756500060000000000002e400b
+    - name: "height"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "mass_wet"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "fuel_percent"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "mass"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c7565000600000000000000000b
+  boolVariables:
+    saves: []
+  stringVariables:
+    saves:
+    - name: "color_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+    - name: "shape_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+--- !u!114 &-584123598876520394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019144104071574223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8522a1b03f1d09c4e8f4581cc99ed617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attachmentSurfaces: 1
+  dragSurfaces: 1
+  colliderArea: 1
+  attachByOverlap: 1
+  physicsCollider: 0
+  clickArea: 1
+  baseDepth: 0
+  composedBaseDepth:
+    variables: {fileID: 0}
+    input: 
+  isComposedDepth: 0
+  depthMultiplier: 1
+  advancedCut: 0
+  cut: 0
+  advancedCutData:
+    cuts: []
+  reduceResolution: 0
+  width_a:
+    variables: {fileID: -5626423761276219043}
+    input: "width_a"
+  width_b:
+    variables: {fileID: -5626423761276219043}
+    input: "width_b"
+  height_a:
+    variables: {fileID: -5626423761276219043}
+    input: "0"
+  height_b:
+    variables: {fileID: -5626423761276219043}
+    input: "height"
+--- !u!114 &-4006463304516982089
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019144104071574223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7560b24127b2fe45909a6821f093671, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  renderQueueOffset: 0
+  pipeData: {fileID: -584123598876520394}
+  textures:
+    textureMode: 0
+    texture:
+      colorTexture: {fileID: 11400000, guid: 6fdc55a8a470b4aac9e6dc3e150036a5, type: 2}
+      shapeTexture: {fileID: 11400000, guid: 89d656413a0a11cfeb58f642d2a6b94b, type: 2}
+    textures: []
+    widthMode: 0
+    width:
+      variables: {fileID: -5626423761276219043}
+      input: "67"
+  colors:
+    mode: 0
+    color:
+      type: 0
+      colorBasic: {r: 0.39417946, g: 0.5360935, b: 0.8113208, a: 1}
+      colorModule: {fileID: 0}
+    colors: []
+  leftCover: 0
+  centerCover: 0
+  rightCover: 0
+  separatorRing: 0
+  smoothShading: 0
+  onSetColorTexture: {}
+--- !u!114 &-776847215304740162
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019144104071574223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a992037912a16d46a9e6c80c7e82ee8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  skinTag: "tank"
+  meshModules:
+  - {fileID: -4006463304516982089}
+  colorTextureName:
+    variableName: "color_tex"
+    referenceToVariables: {fileID: -5626423761276219043}
+    localValue: 
+  shapeTextureName:
+    variableName: "shape_tex"
+    referenceToVariables: {fileID: -5626423761276219043}
+    localValue: 
+  disableColorSelect: 0
+  disableShapeSelect: 0
+--- !u!114 &-2595961554679151476
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019144104071574223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ec10b9375b46f049ae5f1dea9294f6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - position:
+      variables: {fileID: -5626423761276219043}
+      x:
+        variables: {fileID: -5626423761276219043}
+        input: "0"
+      y:
+        variables: {fileID: -5626423761276219043}
+        input: "0"
+  - position:
+      variables: {fileID: -5626423761276219043}
+      x:
+        variables: {fileID: -5626423761276219043}
+        input: "0"
+      y:
+        variables: {fileID: -5626423761276219043}
+        input: "height"
+--- !u!114 &-2628141400040287242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019144104071574223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e6816d1b05c0ac48bfc5b847420486e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  adaptPoints:
+  - reciverType: 0
+    position:
+      variables: {fileID: -5626423761276219043}
+      x:
+        variables: {fileID: -5626423761276219043}
+        input: "0"
+      y:
+        variables: {fileID: -5626423761276219043}
+        input: "0"
+    normal: {x: 0, y: -1}
+    adaptRange:
+      min:
+        variables: {fileID: -5626423761276219043}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: -5626423761276219043}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: -5626423761276219043}
+      position:
+        variables: {fileID: -5626423761276219043}
+        x:
+          variables: {fileID: -5626423761276219043}
+          input: 
+        y:
+          variables: {fileID: -5626423761276219043}
+          input: 
+      size:
+        variables: {fileID: -5626423761276219043}
+        x:
+          variables: {fileID: -5626423761276219043}
+          input: 
+        y:
+          variables: {fileID: -5626423761276219043}
+          input: 
+    defaultOutput:
+      variables: {fileID: -5626423761276219043}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_a"
+      referenceToVariables: {fileID: -5626423761276219043}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: -5626423761276219043}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: -5626423761276219043}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: -5626423761276219043}
+      localValue: 0
+  - reciverType: 0
+    position:
+      variables: {fileID: -5626423761276219043}
+      x:
+        variables: {fileID: -5626423761276219043}
+        input: "0"
+      y:
+        variables: {fileID: -5626423761276219043}
+        input: "height"
+    normal: {x: 0, y: 1}
+    adaptRange:
+      min:
+        variables: {fileID: -5626423761276219043}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: -5626423761276219043}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: -5626423761276219043}
+      position:
+        variables: {fileID: -5626423761276219043}
+        x:
+          variables: {fileID: -5626423761276219043}
+          input: 
+        y:
+          variables: {fileID: -5626423761276219043}
+          input: 
+      size:
+        variables: {fileID: -5626423761276219043}
+        x:
+          variables: {fileID: -5626423761276219043}
+          input: 
+        y:
+          variables: {fileID: -5626423761276219043}
+          input: 
+    defaultOutput:
+      variables: {fileID: -5626423761276219043}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_b"
+      referenceToVariables: {fileID: -5626423761276219043}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: -5626423761276219043}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: -5626423761276219043}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: -5626423761276219043}
+      localValue: 0
+  ignoreOccupied: 0
+  applySeparatorFix: 0
+  applyFairingConeFix: 0
+  original:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+  width:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+--- !u!114 &597344898177430039
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019144104071574223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 641659d31fdc50c4aa71e2efbc218dd3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: -5626423761276219043}
+      x:
+        variables: {fileID: -5626423761276219043}
+        input: "0"
+      y:
+        variables: {fileID: -5626423761276219043}
+        input: "0"
+    normal: {x: 0, y: -1}
+    type: 0
+    output:
+      variables: {fileID: -5626423761276219043}
+      input: "width_a"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: -5626423761276219043}
+      x:
+        variables: {fileID: -5626423761276219043}
+        input: "0"
+      y:
+        variables: {fileID: -5626423761276219043}
+        input: "height"
+    normal: {x: 0, y: 1}
+    type: 0
+    output:
+      variables: {fileID: -5626423761276219043}
+      input: "width_b"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+--- !u!114 &-2382306301405461791
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019144104071574223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e286d6d53d7956c42a93c464053e29e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  impactTolerance: 1
+  ownEngineNozzle: {fileID: 0}
+  polygon: {fileID: -584123598876520394}
+--- !u!114 &-5936083900169972032
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019144104071574223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30c5c5e3479f6f246b7ca416398a7a6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!33 &7465363659929487889
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019144104071574223}
+  m_Mesh: {fileID: 0}
+--- !u!23 &9085762795811721822
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019144104071574223}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_LightmapIndex: 65535
+  m_LightmapIndexDynamic: 65535
+  m_LightmapTilingOffset: {x: 1, y: 1, z: 0, w: 0}
+  m_LightmapTilingOffsetDynamic: {x: 1, y: 1, z: 0, w: 0}
+  m_Materials:
+  - {fileID: 2100000, guid: e52d76acc88b7f1488d5339895c05236, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+  m_EnlightenVertexStream: {fileID: 0}
+--- !u!1 &-4663771598512927475
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1220003242400980922}
+  - component: {fileID: -527890960790036430}
+  - component: {fileID: 7266974424918283643}
+  - component: {fileID: 4049903244640665322}
+  - component: {fileID: -2456329119776876960}
+  - component: {fileID: 2347653563620375821}
+  - component: {fileID: 6601628571325988022}
+  - component: {fileID: 2405061799103884328}
+  - component: {fileID: 6883405890279645832}
+  - component: {fileID: 4592598687515611615}
+  - component: {fileID: 2594491372770470425}
+  - component: {fileID: -2709451840716254437}
+  - component: {fileID: -636705099872699913}
+  m_Layer: 8
+  m_Name: "Window (1)"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1220003242400980922
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_GameObject: {fileID: -4663771598512927475}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.175, z: 0}
+  m_LocalScale: {x: 0.075, y: 1.58384, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8557342289391247045}
+--- !u!114 &-527890960790036430
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -4663771598512927475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d96e122f666f27140a430b6f43b5ac6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  orientation:
+    value:
+      x: 1
+      y: 1
+      z: 0
+--- !u!114 &7266974424918283643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -4663771598512927475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c86f5a5df11278449447b85a93fd5f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  doubleVariables:
+    saves:
+    - name: "width_original"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "width_a"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c756500060000000000002e400b
+    - name: "width_b"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c756500060000000000002e400b
+    - name: "height"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "mass_wet"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "fuel_percent"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "mass"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c7565000600000000000000000b
+  boolVariables:
+    saves: []
+  stringVariables:
+    saves:
+    - name: "color_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+    - name: "shape_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+--- !u!114 &4049903244640665322
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -4663771598512927475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8522a1b03f1d09c4e8f4581cc99ed617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attachmentSurfaces: 1
+  dragSurfaces: 1
+  colliderArea: 1
+  attachByOverlap: 1
+  physicsCollider: 0
+  clickArea: 1
+  baseDepth: 0
+  composedBaseDepth:
+    variables: {fileID: 0}
+    input: 
+  isComposedDepth: 0
+  depthMultiplier: 1
+  advancedCut: 0
+  cut: 0
+  advancedCutData:
+    cuts: []
+  reduceResolution: 0
+  width_a:
+    variables: {fileID: 7266974424918283643}
+    input: "width_a"
+  width_b:
+    variables: {fileID: 7266974424918283643}
+    input: "width_b"
+  height_a:
+    variables: {fileID: 7266974424918283643}
+    input: "0"
+  height_b:
+    variables: {fileID: 7266974424918283643}
+    input: "height"
+--- !u!114 &-2456329119776876960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -4663771598512927475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7560b24127b2fe45909a6821f093671, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  renderQueueOffset: 0
+  pipeData: {fileID: 4049903244640665322}
+  textures:
+    textureMode: 0
+    texture:
+      colorTexture: {fileID: 11400000, guid: 6fdc55a8a470b4aac9e6dc3e150036a5, type: 2}
+      shapeTexture: {fileID: 11400000, guid: 89d656413a0a11cfeb58f642d2a6b94b, type: 2}
+    textures: []
+    widthMode: 0
+    width:
+      variables: {fileID: 7266974424918283643}
+      input: "67"
+  colors:
+    mode: 0
+    color:
+      type: 0
+      colorBasic: {r: 0.3803922, g: 0.5137255, b: 0.7803922, a: 1}
+      colorModule: {fileID: 0}
+    colors: []
+  leftCover: 0
+  centerCover: 0
+  rightCover: 0
+  separatorRing: 0
+  smoothShading: 0
+  onSetColorTexture: {}
+--- !u!114 &2347653563620375821
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -4663771598512927475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a992037912a16d46a9e6c80c7e82ee8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  skinTag: "tank"
+  meshModules:
+  - {fileID: -2456329119776876960}
+  colorTextureName:
+    variableName: "color_tex"
+    referenceToVariables: {fileID: 7266974424918283643}
+    localValue: 
+  shapeTextureName:
+    variableName: "shape_tex"
+    referenceToVariables: {fileID: 7266974424918283643}
+    localValue: 
+  disableColorSelect: 0
+  disableShapeSelect: 0
+--- !u!114 &6601628571325988022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -4663771598512927475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ec10b9375b46f049ae5f1dea9294f6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - position:
+      variables: {fileID: 7266974424918283643}
+      x:
+        variables: {fileID: 7266974424918283643}
+        input: "0"
+      y:
+        variables: {fileID: 7266974424918283643}
+        input: "0"
+  - position:
+      variables: {fileID: 7266974424918283643}
+      x:
+        variables: {fileID: 7266974424918283643}
+        input: "0"
+      y:
+        variables: {fileID: 7266974424918283643}
+        input: "height"
+--- !u!114 &2405061799103884328
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -4663771598512927475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e6816d1b05c0ac48bfc5b847420486e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  adaptPoints:
+  - reciverType: 0
+    position:
+      variables: {fileID: 7266974424918283643}
+      x:
+        variables: {fileID: 7266974424918283643}
+        input: "0"
+      y:
+        variables: {fileID: 7266974424918283643}
+        input: "0"
+    normal: {x: 0, y: -1}
+    adaptRange:
+      min:
+        variables: {fileID: 7266974424918283643}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: 7266974424918283643}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: 7266974424918283643}
+      position:
+        variables: {fileID: 7266974424918283643}
+        x:
+          variables: {fileID: 7266974424918283643}
+          input: 
+        y:
+          variables: {fileID: 7266974424918283643}
+          input: 
+      size:
+        variables: {fileID: 7266974424918283643}
+        x:
+          variables: {fileID: 7266974424918283643}
+          input: 
+        y:
+          variables: {fileID: 7266974424918283643}
+          input: 
+    defaultOutput:
+      variables: {fileID: 7266974424918283643}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_a"
+      referenceToVariables: {fileID: 7266974424918283643}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: 7266974424918283643}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: 7266974424918283643}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: 7266974424918283643}
+      localValue: 0
+  - reciverType: 0
+    position:
+      variables: {fileID: 7266974424918283643}
+      x:
+        variables: {fileID: 7266974424918283643}
+        input: "0"
+      y:
+        variables: {fileID: 7266974424918283643}
+        input: "height"
+    normal: {x: 0, y: 1}
+    adaptRange:
+      min:
+        variables: {fileID: 7266974424918283643}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: 7266974424918283643}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: 7266974424918283643}
+      position:
+        variables: {fileID: 7266974424918283643}
+        x:
+          variables: {fileID: 7266974424918283643}
+          input: 
+        y:
+          variables: {fileID: 7266974424918283643}
+          input: 
+      size:
+        variables: {fileID: 7266974424918283643}
+        x:
+          variables: {fileID: 7266974424918283643}
+          input: 
+        y:
+          variables: {fileID: 7266974424918283643}
+          input: 
+    defaultOutput:
+      variables: {fileID: 7266974424918283643}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_b"
+      referenceToVariables: {fileID: 7266974424918283643}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: 7266974424918283643}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: 7266974424918283643}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: 7266974424918283643}
+      localValue: 0
+  ignoreOccupied: 0
+  applySeparatorFix: 0
+  applyFairingConeFix: 0
+  original:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+  width:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+--- !u!114 &6883405890279645832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -4663771598512927475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 641659d31fdc50c4aa71e2efbc218dd3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: 7266974424918283643}
+      x:
+        variables: {fileID: 7266974424918283643}
+        input: "0"
+      y:
+        variables: {fileID: 7266974424918283643}
+        input: "0"
+    normal: {x: 0, y: -1}
+    type: 0
+    output:
+      variables: {fileID: 7266974424918283643}
+      input: "width_a"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: 7266974424918283643}
+      x:
+        variables: {fileID: 7266974424918283643}
+        input: "0"
+      y:
+        variables: {fileID: 7266974424918283643}
+        input: "height"
+    normal: {x: 0, y: 1}
+    type: 0
+    output:
+      variables: {fileID: 7266974424918283643}
+      input: "width_b"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+--- !u!114 &4592598687515611615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -4663771598512927475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e286d6d53d7956c42a93c464053e29e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  impactTolerance: 1
+  ownEngineNozzle: {fileID: 0}
+  polygon: {fileID: 4049903244640665322}
+--- !u!114 &2594491372770470425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -4663771598512927475}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30c5c5e3479f6f246b7ca416398a7a6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!33 &-2709451840716254437
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -4663771598512927475}
+  m_Mesh: {fileID: 0}
+--- !u!23 &-636705099872699913
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -4663771598512927475}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_LightmapIndex: 65535
+  m_LightmapIndexDynamic: 65535
+  m_LightmapTilingOffset: {x: 1, y: 1, z: 0, w: 0}
+  m_LightmapTilingOffsetDynamic: {x: 1, y: 1, z: 0, w: 0}
+  m_Materials:
+  - {fileID: 2100000, guid: e52d76acc88b7f1488d5339895c05236, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+  m_EnlightenVertexStream: {fileID: 0}
+--- !u!1 &6350886229726651144
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7226011427012666246}
+  - component: {fileID: 2155186545282811976}
+  - component: {fileID: 1510791292916326895}
+  - component: {fileID: -195336787111475163}
+  - component: {fileID: -893599570715355731}
+  - component: {fileID: 7378492576990902135}
+  - component: {fileID: 2660649201472881089}
+  - component: {fileID: 2926622109772055609}
+  - component: {fileID: 1727625897644590835}
+  - component: {fileID: -9023585936305689211}
+  - component: {fileID: -666194546334635480}
+  - component: {fileID: -5275493589104672540}
+  - component: {fileID: -8137753382096142774}
+  m_Layer: 8
+  m_Name: "Window (2)"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7226011427012666246
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_GameObject: {fileID: 6350886229726651144}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.13, z: 0}
+  m_LocalScale: {x: 0.081, y: 1.6, z: 1}
+  m_Children: []
+  m_Father: {fileID: 8557342289391247045}
+--- !u!114 &2155186545282811976
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6350886229726651144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d96e122f666f27140a430b6f43b5ac6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  orientation:
+    value:
+      x: 1
+      y: 1
+      z: 0
+--- !u!114 &1510791292916326895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6350886229726651144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c86f5a5df11278449447b85a93fd5f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  doubleVariables:
+    saves:
+    - name: "width_original"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "width_a"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c756500060000000000002c400b
+    - name: "width_b"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c756500060000000000002c400b
+    - name: "height"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c7565000666666666666602400b
+    - name: "mass_wet"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "fuel_percent"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "mass"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c7565000600000000000000000b
+  boolVariables:
+    saves: []
+  stringVariables:
+    saves:
+    - name: "color_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+    - name: "shape_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+--- !u!114 &-195336787111475163
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6350886229726651144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8522a1b03f1d09c4e8f4581cc99ed617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attachmentSurfaces: 1
+  dragSurfaces: 1
+  colliderArea: 1
+  attachByOverlap: 1
+  physicsCollider: 0
+  clickArea: 1
+  baseDepth: 0
+  composedBaseDepth:
+    variables: {fileID: 0}
+    input: 
+  isComposedDepth: 0
+  depthMultiplier: 1
+  advancedCut: 0
+  cut: 0
+  advancedCutData:
+    cuts: []
+  reduceResolution: 0
+  width_a:
+    variables: {fileID: 1510791292916326895}
+    input: "width_a"
+  width_b:
+    variables: {fileID: 1510791292916326895}
+    input: "width_b"
+  height_a:
+    variables: {fileID: 1510791292916326895}
+    input: "0"
+  height_b:
+    variables: {fileID: 1510791292916326895}
+    input: "height"
+--- !u!114 &-893599570715355731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6350886229726651144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7560b24127b2fe45909a6821f093671, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  renderQueueOffset: 0
+  pipeData: {fileID: -195336787111475163}
+  textures:
+    textureMode: 0
+    texture:
+      colorTexture: {fileID: 11400000, guid: 6fdc55a8a470b4aac9e6dc3e150036a5, type: 2}
+      shapeTexture: {fileID: 11400000, guid: 89d656413a0a11cfeb58f642d2a6b94b, type: 2}
+    textures: []
+    widthMode: 0
+    width:
+      variables: {fileID: 1510791292916326895}
+      input: "67"
+  colors:
+    mode: 0
+    color:
+      type: 0
+      colorBasic: {r: 0.3286312, g: 0.3291763, b: 0.3301887, a: 1}
+      colorModule: {fileID: 0}
+    colors: []
+  leftCover: 0
+  centerCover: 0
+  rightCover: 0
+  separatorRing: 0
+  smoothShading: 0
+  onSetColorTexture: {}
+--- !u!114 &7378492576990902135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6350886229726651144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a992037912a16d46a9e6c80c7e82ee8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  skinTag: "tank"
+  meshModules:
+  - {fileID: -893599570715355731}
+  colorTextureName:
+    variableName: "color_tex"
+    referenceToVariables: {fileID: 1510791292916326895}
+    localValue: 
+  shapeTextureName:
+    variableName: "shape_tex"
+    referenceToVariables: {fileID: 1510791292916326895}
+    localValue: 
+  disableColorSelect: 0
+  disableShapeSelect: 0
+--- !u!114 &2660649201472881089
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6350886229726651144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ec10b9375b46f049ae5f1dea9294f6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - position:
+      variables: {fileID: 1510791292916326895}
+      x:
+        variables: {fileID: 1510791292916326895}
+        input: "0"
+      y:
+        variables: {fileID: 1510791292916326895}
+        input: "0"
+  - position:
+      variables: {fileID: 1510791292916326895}
+      x:
+        variables: {fileID: 1510791292916326895}
+        input: "0"
+      y:
+        variables: {fileID: 1510791292916326895}
+        input: "height"
+--- !u!114 &2926622109772055609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6350886229726651144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e6816d1b05c0ac48bfc5b847420486e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  adaptPoints:
+  - reciverType: 0
+    position:
+      variables: {fileID: 1510791292916326895}
+      x:
+        variables: {fileID: 1510791292916326895}
+        input: "0"
+      y:
+        variables: {fileID: 1510791292916326895}
+        input: "0"
+    normal: {x: 0, y: -1}
+    adaptRange:
+      min:
+        variables: {fileID: 1510791292916326895}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: 1510791292916326895}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: 1510791292916326895}
+      position:
+        variables: {fileID: 1510791292916326895}
+        x:
+          variables: {fileID: 1510791292916326895}
+          input: 
+        y:
+          variables: {fileID: 1510791292916326895}
+          input: 
+      size:
+        variables: {fileID: 1510791292916326895}
+        x:
+          variables: {fileID: 1510791292916326895}
+          input: 
+        y:
+          variables: {fileID: 1510791292916326895}
+          input: 
+    defaultOutput:
+      variables: {fileID: 1510791292916326895}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_a"
+      referenceToVariables: {fileID: 1510791292916326895}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: 1510791292916326895}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: 1510791292916326895}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: 1510791292916326895}
+      localValue: 0
+  - reciverType: 0
+    position:
+      variables: {fileID: 1510791292916326895}
+      x:
+        variables: {fileID: 1510791292916326895}
+        input: "0"
+      y:
+        variables: {fileID: 1510791292916326895}
+        input: "height"
+    normal: {x: 0, y: 1}
+    adaptRange:
+      min:
+        variables: {fileID: 1510791292916326895}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: 1510791292916326895}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: 1510791292916326895}
+      position:
+        variables: {fileID: 1510791292916326895}
+        x:
+          variables: {fileID: 1510791292916326895}
+          input: 
+        y:
+          variables: {fileID: 1510791292916326895}
+          input: 
+      size:
+        variables: {fileID: 1510791292916326895}
+        x:
+          variables: {fileID: 1510791292916326895}
+          input: 
+        y:
+          variables: {fileID: 1510791292916326895}
+          input: 
+    defaultOutput:
+      variables: {fileID: 1510791292916326895}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_b"
+      referenceToVariables: {fileID: 1510791292916326895}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: 1510791292916326895}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: 1510791292916326895}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: 1510791292916326895}
+      localValue: 0
+  ignoreOccupied: 0
+  applySeparatorFix: 0
+  applyFairingConeFix: 0
+  original:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+  width:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+--- !u!114 &1727625897644590835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6350886229726651144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 641659d31fdc50c4aa71e2efbc218dd3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: 1510791292916326895}
+      x:
+        variables: {fileID: 1510791292916326895}
+        input: "0"
+      y:
+        variables: {fileID: 1510791292916326895}
+        input: "0"
+    normal: {x: 0, y: -1}
+    type: 0
+    output:
+      variables: {fileID: 1510791292916326895}
+      input: "width_a"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: 1510791292916326895}
+      x:
+        variables: {fileID: 1510791292916326895}
+        input: "0"
+      y:
+        variables: {fileID: 1510791292916326895}
+        input: "height"
+    normal: {x: 0, y: 1}
+    type: 0
+    output:
+      variables: {fileID: 1510791292916326895}
+      input: "width_b"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+--- !u!114 &-9023585936305689211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6350886229726651144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e286d6d53d7956c42a93c464053e29e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  impactTolerance: 1
+  ownEngineNozzle: {fileID: 0}
+  polygon: {fileID: -195336787111475163}
+--- !u!114 &-666194546334635480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6350886229726651144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30c5c5e3479f6f246b7ca416398a7a6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!33 &-5275493589104672540
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6350886229726651144}
+  m_Mesh: {fileID: 0}
+--- !u!23 &-8137753382096142774
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6350886229726651144}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_LightmapIndex: 65535
+  m_LightmapIndexDynamic: 65535
+  m_LightmapTilingOffset: {x: 1, y: 1, z: 0, w: 0}
+  m_LightmapTilingOffsetDynamic: {x: 1, y: 1, z: 0, w: 0}
+  m_Materials:
+  - {fileID: 2100000, guid: e52d76acc88b7f1488d5339895c05236, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+  m_EnlightenVertexStream: {fileID: 0}
+--- !u!114 &3110068989121686249
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -21168788834986637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a01d8382f787b844d84fe3e7463aba27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName:
+    TranslatableName: "Habitation Module"
+    plainText: 1
+  description:
+    TranslatableName: "A part of a spacestation including crew's utilities, food, water, and daily necesities. Minor assembelly required"
+    plainText: 1
+  mass:
+    variables: {fileID: 4841181669701658052}
+    input: "mass"
+  centerOfMass:
+    variables: {fileID: 4841181669701658052}
+    x:
+      variables: {fileID: 4841181669701658052}
+      input: "0"
+    y:
+      variables: {fileID: 4841181669701658052}
+      input: "height / 2"
+  orientation: {fileID: -2118609289927150206}
+  variablesModule: {fileID: 4841181669701658052}
+  variants:
+  - variants:
+    - changes: []
+      tags:
+      - tag: {fileID: 11400000, guid: 75adc6c10bf56a563ef5dbe0cb766666, type: 2}
+        priority: 0
+      cost: 0
+    tags: []
+  onPartUsed:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: "ToggleTransfer"
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: "UnityEngine.Object, UnityEngine"
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  temperature: -Infinity
+--- !u!114 &-2118609289927150206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -21168788834986637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d96e122f666f27140a430b6f43b5ac6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  orientation:
+    value:
+      x: 1
+      y: 1
+      z: 0
+--- !u!114 &4841181669701658052
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -21168788834986637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c86f5a5df11278449447b85a93fd5f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  doubleVariables:
+    saves:
+    - name: "width_original"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "width_a"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c7565000600000000000000400b
+    - name: "width_b"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c7565000600000000000000400b
+    - name: "height"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c7565000600000000000010400b
+    - name: "mass_wet"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "fuel_percent"
+      save: 1
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c75650006000000000000f03f0b
+    - name: "mass"
+      save: 0
+      data: 0001000000ffffffff010000000000000004010000000d53797374656d2e446f75626c6501000000076d5f76616c7565000600000000000000000b
+  boolVariables:
+    saves: []
+  stringVariables:
+    saves:
+    - name: "color_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+    - name: "shape_tex"
+      save: 1
+      data: 0001000000ffffffff01000000000000000601000000015f0b
+--- !u!114 &6421928029493232423
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -21168788834986637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8522a1b03f1d09c4e8f4581cc99ed617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attachmentSurfaces: 1
+  dragSurfaces: 1
+  colliderArea: 1
+  attachByOverlap: 1
+  physicsCollider: 0
+  clickArea: 1
+  baseDepth: 0
+  composedBaseDepth:
+    variables: {fileID: 0}
+    input: 
+  isComposedDepth: 0
+  depthMultiplier: 1
+  advancedCut: 0
+  cut: 0
+  advancedCutData:
+    cuts: []
+  reduceResolution: 0
+  width_a:
+    variables: {fileID: 4841181669701658052}
+    input: "width_a"
+  width_b:
+    variables: {fileID: 4841181669701658052}
+    input: "width_b"
+  height_a:
+    variables: {fileID: 4841181669701658052}
+    input: "0"
+  height_b:
+    variables: {fileID: 4841181669701658052}
+    input: "height"
+--- !u!114 &-4471233686414473133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -21168788834986637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7560b24127b2fe45909a6821f093671, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  renderQueueOffset: 0
+  pipeData: {fileID: 6421928029493232423}
+  textures:
+    textureMode: 0
+    texture:
+      colorTexture: {fileID: 11400000, guid: ed2b2bcfb6ddc48f56cf3ba289e203c3, type: 2}
+      shapeTexture: {fileID: 11400000, guid: b59ace3af141e6784e6586060d7e8ab0, type: 2}
+    textures: []
+    widthMode: 0
+    width:
+      variables: {fileID: 0}
+      input: 
+  colors:
+    mode: 0
+    color:
+      type: 0
+      colorBasic: {r: 1, g: 1, b: 1, a: 1}
+      colorModule: {fileID: 0}
+    colors: []
+  leftCover: 0
+  centerCover: 0
+  rightCover: 0
+  separatorRing: 0
+  smoothShading: 0
+  onSetColorTexture: {}
+--- !u!114 &1931089952145539523
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -21168788834986637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a992037912a16d46a9e6c80c7e82ee8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  skinTag: "tank"
+  meshModules:
+  - {fileID: -4471233686414473133}
+  colorTextureName:
+    variableName: "color_tex"
+    referenceToVariables: {fileID: 4841181669701658052}
+    localValue: 
+  shapeTextureName:
+    variableName: "shape_tex"
+    referenceToVariables: {fileID: 4841181669701658052}
+    localValue: 
+  disableColorSelect: 0
+  disableShapeSelect: 0
+--- !u!114 &-1368071008663902891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -21168788834986637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ec10b9375b46f049ae5f1dea9294f6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - position:
+      variables: {fileID: 4841181669701658052}
+      x:
+        variables: {fileID: 4841181669701658052}
+        input: "0"
+      y:
+        variables: {fileID: 4841181669701658052}
+        input: "0"
+  - position:
+      variables: {fileID: 4841181669701658052}
+      x:
+        variables: {fileID: 4841181669701658052}
+        input: "0"
+      y:
+        variables: {fileID: 4841181669701658052}
+        input: "height"
+--- !u!114 &5592771388319461808
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -21168788834986637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e6816d1b05c0ac48bfc5b847420486e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  adaptPoints:
+  - reciverType: 0
+    position:
+      variables: {fileID: 4841181669701658052}
+      x:
+        variables: {fileID: 4841181669701658052}
+        input: "0"
+      y:
+        variables: {fileID: 4841181669701658052}
+        input: "0"
+    normal: {x: 0, y: -1}
+    adaptRange:
+      min:
+        variables: {fileID: 4841181669701658052}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: 4841181669701658052}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: 4841181669701658052}
+      position:
+        variables: {fileID: 4841181669701658052}
+        x:
+          variables: {fileID: 4841181669701658052}
+          input: 
+        y:
+          variables: {fileID: 4841181669701658052}
+          input: 
+      size:
+        variables: {fileID: 4841181669701658052}
+        x:
+          variables: {fileID: 4841181669701658052}
+          input: 
+        y:
+          variables: {fileID: 4841181669701658052}
+          input: 
+    defaultOutput:
+      variables: {fileID: 4841181669701658052}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_a"
+      referenceToVariables: {fileID: 4841181669701658052}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: 4841181669701658052}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: 4841181669701658052}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: 4841181669701658052}
+      localValue: 0
+  - reciverType: 0
+    position:
+      variables: {fileID: 4841181669701658052}
+      x:
+        variables: {fileID: 4841181669701658052}
+        input: "0"
+      y:
+        variables: {fileID: 4841181669701658052}
+        input: "height"
+    normal: {x: 0, y: 1}
+    adaptRange:
+      min:
+        variables: {fileID: 4841181669701658052}
+        input: "width_original - 3.5"
+      max:
+        variables: {fileID: 4841181669701658052}
+        input: "width_original + 3.5"
+    type: 0
+    extraTypes: []
+    priority: []
+    inputArea:
+      variables: {fileID: 4841181669701658052}
+      position:
+        variables: {fileID: 4841181669701658052}
+        x:
+          variables: {fileID: 4841181669701658052}
+          input: 
+        y:
+          variables: {fileID: 4841181669701658052}
+          input: 
+      size:
+        variables: {fileID: 4841181669701658052}
+        x:
+          variables: {fileID: 4841181669701658052}
+          input: 
+        y:
+          variables: {fileID: 4841181669701658052}
+          input: 
+    defaultOutput:
+      variables: {fileID: 4841181669701658052}
+      input: "width_original"
+    outputOffset: 0
+    output:
+      variableName: "width_b"
+      referenceToVariables: {fileID: 4841181669701658052}
+      localValue: 0
+    isOccupied:
+      variableName: 
+      referenceToVariables: {fileID: 4841181669701658052}
+      localValue: 0
+    differenceX:
+      variableName: 
+      referenceToVariables: {fileID: 4841181669701658052}
+      localValue: 0
+    differenceY:
+      variableName: 
+      referenceToVariables: {fileID: 4841181669701658052}
+      localValue: 0
+  ignoreOccupied: 0
+  applySeparatorFix: 0
+  applyFairingConeFix: 0
+  original:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+  width:
+    variableName: 
+    referenceToVariables: {fileID: 0}
+    localValue: 0
+--- !u!114 &-753581511557720762
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -21168788834986637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 641659d31fdc50c4aa71e2efbc218dd3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  points:
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: 4841181669701658052}
+      x:
+        variables: {fileID: 4841181669701658052}
+        input: "0"
+      y:
+        variables: {fileID: 4841181669701658052}
+        input: "0"
+    normal: {x: 0, y: -1}
+    type: 0
+    output:
+      variables: {fileID: 4841181669701658052}
+      input: "width_a"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+  - toggle: 0
+    enabled:
+      variableName: 
+      referenceToVariables: {fileID: 0}
+      localValue: 0
+    position:
+      variables: {fileID: 4841181669701658052}
+      x:
+        variables: {fileID: 4841181669701658052}
+        input: "0"
+      y:
+        variables: {fileID: 4841181669701658052}
+        input: "height"
+    normal: {x: 0, y: 1}
+    type: 0
+    output:
+      variables: {fileID: 4841181669701658052}
+      input: "width_b"
+    outputOffset: 0
+    shareIsOccupied: 0
+    shareIndex: 0
+--- !u!114 &670687725900746531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -21168788834986637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e286d6d53d7956c42a93c464053e29e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  impactTolerance: 1
+  ownEngineNozzle: {fileID: 0}
+  polygon: {fileID: 6421928029493232423}
+--- !u!114 &7807284000722124723
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -21168788834986637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30c5c5e3479f6f246b7ca416398a7a6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!23 &5386153107534121409
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -21168788834986637}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_LightmapIndex: 65535
+  m_LightmapIndexDynamic: 65535
+  m_LightmapTilingOffset: {x: 1, y: 1, z: 0, w: 0}
+  m_LightmapTilingOffsetDynamic: {x: 1, y: 1, z: 0, w: 0}
+  m_Materials:
+  - {fileID: 2100000, guid: e52d76acc88b7f1488d5339895c05236, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+  m_EnlightenVertexStream: {fileID: 0}
+--- !u!33 &-8284107947516073135
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: -21168788834986637}
+  m_Mesh: {fileID: 0}
